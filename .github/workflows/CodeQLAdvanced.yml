@@ -13,9 +13,9 @@ name: "CodeQL Advanced"
 
 on:
   push:
-    branches: [ "AndroidAicore" ]
+    branches: [ "Master" ]
   pull_request:
-    branches: [ "AndroidAicore" ]
+    branches: [ "Master" ]
   schedule:
     - cron: '33 23 * * 0'
 
